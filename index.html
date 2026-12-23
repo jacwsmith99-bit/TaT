@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09171e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Travel a Trip</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div id="brand"></div>
+  <div id="level"></div>
+  <strong id="money"></strong>
+  <button id="menu" aria-label="Settings and help"></button>
+</header>
+<main>
+  <section class="map">
+    <canvas aria-label="Travel map with route preview. Drag to pan or pinch to zoom."></canvas>
+    <div id="location"></div>
+    <div id="tools"></div>
+    <div id="scale"></div>
+    <button id="find" hidden>+ $</button>
+    <div id="notice" role="status" hidden></div>
+  </section>
+  <aside>
+    <section id="board"></section>
+    <nav></nav>
+  </aside>
+</main>
+<dialog><div class="bar"><h2></h2><button id="close" aria-label="Close"></button></div><div id="sheet"></div></dialog>
+<script type="module" src="./src/app.mjs"></script>
+</body></html>
